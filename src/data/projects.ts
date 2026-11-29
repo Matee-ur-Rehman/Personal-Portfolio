@@ -5,7 +5,7 @@ export const projects: Project[] = [
     slug: "studymind-ai",
     name: "StudyMind AI",
     description:
-      "An AI study companion that turns PDFs, lecture videos, and articles into chat, quizzes, flashcards, a knowledge graph, and a personalized study roadmap — built so students can turn scattered material into an actual study plan.",
+      "An AI study companion that turns PDFs, videos, and articles into chat, quizzes, flashcards, a knowledge graph, and study roadmaps.",
     stack: [
       "Python",
       "FastAPI",
@@ -30,7 +30,7 @@ export const projects: Project[] = [
     slug: "chesswala",
     name: "ChessWala — AI Chess Engine",
     description:
-      "An AlphaZero-inspired chess engine combining a deep residual neural network with Monte Carlo Tree Search, able to both play at a strong level and analyze games move-by-move with Chess.com-style move classifications.",
+      "An end-to-end AlphaZero-inspired chess engine: a deep residual network with Monte Carlo Tree Search to play and analyze games.",
     role: "Designed, trained, and built the complete engine end-to-end — supervised pretraining on up to 5 million Lichess positions, self-play reinforcement learning, MCTS search, and a PyQt6 desktop GUI with a move-by-move game analyzer.",
     stack: [
       "Python",
@@ -50,9 +50,10 @@ export const projects: Project[] = [
     slug: "smart-institutional-operations",
     name: "Smart Institutional Operations and Information System",
     description:
-      "An integrated web and mobile platform to streamline academic and administrative operations for administrators, teachers, students, and parents — with modules for homework, examinations, results, fee tracking, timetables, academic calendars, announcements, and complaint management.",
+      "A web and mobile platform for academic and administrative operations, built for administrators, teachers, students, and parents.",
     stack: ["Python", "FastAPI", "PostgreSQL", "Flutter"],
     status: "in-progress",
     featured: false,
+    // GitHub URL to be added once provided.
   },
 ];
