@@ -5,6 +5,10 @@ export interface TimelineEntry {
   period?: string;
   /** e.g. "Remote" or "On-site" — shown next to the period. */
   location?: string;
+  /** e.g. "6 weeks" — shown as a badge on work entries. */
+  duration?: string;
+  /** Marks a role that is still ongoing (filled marker on the timeline). */
+  current?: boolean;
   note?: string;
   bullets?: string[];
   link?: { label: string; href: string };
@@ -16,21 +20,24 @@ export const experience: TimelineEntry[] = [
     organization: "Quantum Logics",
     location: "Remote",
     period: "13 Jul 2026 – Present",
+    current: true,
     bullets: [
-      "Contributed to StudyMind AI, the AI-powered learning solution of Quantum Learning Workspace, designed for personalized and interactive learning.",
-      "Worked on the document ingestion and knowledge-processing pipeline, and implemented embedding-based representations for semantic retrieval of educational content.",
-      "Contributed to the AI Quiz Generator, Weak Topic Detection, and Knowledge Graph modules.",
+      "Contributed to StudyMind AI, an AI-powered learning platform.",
+      "Worked on document ingestion and knowledge-processing pipelines.",
+      "Implemented embedding-based representations for semantic retrieval of educational content.",
+      "Contributed to AI Quiz Generator, Weak Topic Detection, and Knowledge Graph modules.",
     ],
   },
   {
     title: "AI/ML Intern",
-    organization: "IST",
+    organization: "Institute of Space Technology (IST)",
     location: "On-site",
-    period: "4 Aug – 15 Sep 2026 (six weeks)",
+    period: "4 Aug – 15 Sep 2026",
+    duration: "6 weeks",
     bullets: [
       "Completed a six-week internship focused on Artificial Intelligence and Machine Learning.",
-      "Gained hands-on exposure to AI/ML concepts, Python-based development, and practical machine learning workflows.",
-      "Worked on understanding data processing, model development, and the application of machine learning techniques.",
+      "Gained practical exposure to Python-based development and machine learning workflows.",
+      "Worked on data processing, model development, and applying machine learning techniques.",
     ],
   },
 ];
