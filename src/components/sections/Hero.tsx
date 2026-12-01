@@ -77,7 +77,7 @@ export default function Hero() {
             Current Focus
           </p>
           <p className="mt-2 font-display text-lg font-semibold text-text-primary">
-            Artificial Intelligence &amp; Machine Learning
+            AI/ML Engineering &amp; Generative AI
           </p>
 
           <p className="mt-6 font-mono text-xs uppercase tracking-[0.08em] text-text-tertiary">
@@ -93,8 +93,8 @@ export default function Hero() {
               aria-hidden="true"
             />
             <p className="font-mono text-[0.8125rem] leading-[1.5] text-text-secondary">
-              Open to AI/ML internships and relevant software development
-              opportunities.
+              Open to AI/ML engineering roles, internships, and research
+              collaborations.
             </p>
           </div>
         </div>
