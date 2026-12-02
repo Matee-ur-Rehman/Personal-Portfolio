@@ -20,6 +20,7 @@ export const experience: TimelineEntry[] = [
     organization: "Quantum Logics",
     location: "Remote",
     period: "15 Jul 2026 – 14 Oct 2026",
+       duration: "3 months",
     current: true,
     bullets: [
       "Contributed to StudyMind AI, an AI-powered learning platform.",
