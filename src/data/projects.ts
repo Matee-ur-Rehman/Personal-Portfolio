@@ -23,8 +23,7 @@ export const projects: Project[] = [
     ],
     status: "completed",
     featured: true,
-    // GitHub link withheld until the exposed secret in repo history is
-    // rotated and employer permission to link the org repo is confirmed.
+    githubUrl: "https://github.com/QuantumLogicsLabs/QuantumLearningWorkspace",
   },
   {
     slug: "chesswala",
