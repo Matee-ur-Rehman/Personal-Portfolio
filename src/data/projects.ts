@@ -50,10 +50,10 @@ export const projects: Project[] = [
     slug: "smart-institutional-operations",
     name: "Smart Institutional Operations and Information System",
     description:
-      "A web and mobile platform for academic and administrative operations, built for administrators, teachers, students, and parents.",
+      "A web and mobile institutional management platform in development, focused on administrative and teacher-facing operations.",
     stack: ["Python", "FastAPI", "PostgreSQL", "Flutter"],
     status: "in-progress",
     featured: false,
-    // GitHub URL to be added once provided.
+    githubUrl: "https://github.com/Matee-ur-Rehman/Smart-Institutional-Operations-and-Information-System",
   },
 ];
