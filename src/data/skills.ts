@@ -16,19 +16,17 @@ export const skillGroups: SkillGroup[] = [
       "Model Training & Evaluation",
       "Data Preprocessing",
       "Natural Language Processing",
-      "Computer Vision",
     ],
   },
   {
     label: "Frameworks & Libraries",
-    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "Pandas", "NumPy", "Hugging Face", "FastAPI"],
+    skills: ["PyTorch", "TensorFlow", "Scikit-learn", "Pandas", "NumPy", "FastAPI"],
   },
   {
     label: "Generative AI",
     skills: [
       "Large Language Models (LLMs)",
       "Retrieval-Augmented Generation (RAG)",
-      "LangChain",
       "Prompt Engineering",
       "Generative AI Applications",
     ],
