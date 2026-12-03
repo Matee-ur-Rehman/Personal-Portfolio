@@ -15,6 +15,22 @@ export interface TimelineEntry {
 }
 
 export const experience: TimelineEntry[] = [
+    {
+    title: "Research Intern – Artificial Intelligence & Machine Learning",
+    organization: "Institute of Space Technology (IST), Islamabad",
+    location: "On-site",
+    period: "23 Sep 2026 – Present",
+    duration: "Ongoing",
+    current: true,
+    bullets: [
+      "Working on AI/ML research focused on sleep disorder analysis under faculty supervision.",
+      "Reviewing recent research papers on sleep disorders, multimodal learning, and explainable AI.",
+      "Analyzing research methodologies, datasets, performance metrics, limitations, and research gaps.",
+      "Exploring multimodal fusion and explainability techniques for improved sleep disorder detection.",
+      "Reproducing and evaluating existing deep learning architectures, including SleepMamba.",
+      "Collaborating on experiments, literature review, and research paper development.",
+    ],
+  },
   {
     title: "AI/ML Intern",
     organization: "Quantum Logics",
