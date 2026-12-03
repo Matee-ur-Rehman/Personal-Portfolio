@@ -18,7 +18,7 @@ export const experience: TimelineEntry[] = [
     {
     title: "Research Intern – Artificial Intelligence & Machine Learning",
     organization: "Institute of Space Technology (IST), Islamabad",
-    location: "On-site",
+    location: "Hybrid",
     period: "23 Sep 2026 – Present",
     duration: "Ongoing",
     current: true,
